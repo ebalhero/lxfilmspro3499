@@ -169,13 +169,13 @@ export const siteConfig = {
 
   // Slide 10: Main Package Card (Standard Promo RM 3499)
   mainPackage: {
-    topBanner: "Exclusive only for 2026 Booking!",
+    topBanner: "Exclusive only for 2026/2027 Booking!",
     titleItalic: "Standard Promo",
     titleRegular: "Photo & Video",
     subtitle: "Nikah Session + Sanding + Outdoor",
     offerPrice: "RM 3499",
     normalPriceLabel: "NP : ",
-    normalPriceValue: "RM 4499",
+    normalPriceValue: "RM 4999",
     photographyItems: [
       { boldPrefix: "9 Hours", text: " Of Coverage" },
       { boldPrefix: "1 Senior Photographer", text: "" },
@@ -315,7 +315,7 @@ export const siteConfig = {
         id: "solo-1999",
         bannerBg: "#68bf45",
         bannerTextColor: "#1a1a1a",
-        topBanner: "Exclusive only for 2026 Booking!",
+        topBanner: "Exclusive only for 2026/2027 Booking!",
         titleItalic: "Standard ",
         titleRegular1: "Photo",
         titleBoldConnector: "",
@@ -466,7 +466,7 @@ export const siteConfig = {
         id: "one-event-combo-1699",
         bannerBg: "#e8830c",
         bannerTextColor: "#1a1a1a",
-        topBanner: "Exclusive only for 2026 Booking!",
+        topBanner: "Exclusive only for 2026/2027 Booking!",
         titleItalic: "One-Event",
         titleRegular1: "",
         titleBoldConnector: "",
